@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bootstrap Practical</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">My Website</a>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Container and Typography -->
+    <div class="container mt-4">
+        <h1 class="text-center text-primary">
+            Welcome to Bootstrap
+        </h1>
+        <p class="text-center">
+            This is a simple responsive webpage using Bootstrap.
+        </p>
+        <!-- Buttons -->
+        <h3>Bootstrap Buttons</h3>
+        <button class="btn btn-primary">Primary</button>
+        <button class="btn btn-success">Success</button>
+        <button class="btn btn-danger">Danger</button>
+        <hr>
+        <!-- Table -->
+        <h3>Student Information</h3>
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped">
+                <tr class="table-dark">
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Rahul</td>
+                    <td>Computer</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Amit</td>
+                    <td>IT</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Priya</td>
+                    <td>AIML</td>
+                </tr>
+            </table>
+        </div>
+        <hr>
+        <!-- Form -->
+        <h3>Student Registration Form</h3>
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Student Name</label>
+                <input type="text" class="form-control"
+                placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control"
+                placeholder="Enter your email">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Department</label>
+                <select class="form-select">
+                    <option>Computer</option>
+                    <option>IT</option>
+                    <option>AIML</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary">
+                Submit
+            </button>
+        </form>
+    </div>
+</body>
+</html>
+
+<!-- Class	Purpose
+container	          Creates responsive content area
+mt-4	              Adds top margin
+text-center	          Aligns text in center
+text-primary	      Gives blue text color
+navbar	              Creates navigation bar
+bg-dark	              Gives dark background
+btn	                  Creates Bootstrap button
+btn-success	          Creates green button
+table	              Styles the table
+table-striped	      Adds alternate row colors
+table-bordered	      Adds table borders
+form-control	      Styles input fields
+form-select	          Styles dropdown list-->
